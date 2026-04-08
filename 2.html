@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Thank You - We Love GitHub</title>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1280px;
+            height: 720px;
+            overflow: hidden;
+            background-color: #0d1117;
+            font-family: 'Poppins', sans-serif;
+            position: relative;
+        }
+
+        .text-aws-orange { color: #58a6ff; }
+        .bg-aws-orange { background-color: #58a6ff; }
+        .text-aws-dark { color: #c9d1d9; }
+        .bg-aws-dark { background-color: #161b22; }
+        .border-aws-dark { border-color: #30363d; }
+        .text-gray-600 { color: #8b949e; }
+        .text-gray-500 { color: #8b949e; }
+        .bg-gray-100 { background-color: #161b22; }
+        .border-white { border-color: #0d1117; }
+
+        .slide-container {
+            display: flex;
+            flex-direction: column;
+            width: 1280px;
+            height: 720px;
+            position: relative;
+        }
+
+        .main-content {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            z-index: 10;
+        }
+
+        .hero-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 700;
+            line-height: 0.95;
+            text-transform: uppercase;
+        }
+
+        .sticker-badge {
+            transform: rotate(10deg);
+            box-shadow: 4px 4px 0px #58a6ff;
+            transition: transform 0.3s ease;
+        }
+
+        .role-pill {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            box-shadow: 4px 4px 0px #58a6ff;
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .blob-1 {
+            position: absolute;
+            top: -50px;
+            left: -50px;
+            width: 320px;
+            height: 320px;
+            background-color: #58a6ff;
+            border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+            opacity: 0.08;
+            z-index: 0;
+        }
+
+        .blob-2 {
+            position: absolute;
+            bottom: -60px;
+            right: -60px;
+            width: 420px;
+            height: 420px;
+            background-color: #3fb950;
+            border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+            opacity: 0.08;
+            z-index: 0;
+        }
+
+        .doodle-star {
+            position: absolute;
+            color: #58a6ff;
+        }
+
+        .photo-frame {
+            border: 1px solid #30363d;
+            border-radius: 24px;
+            box-shadow: 12px 12px 0px #58a6ff;
+            overflow: hidden;
+            background-color: #161b22;
+            position: relative;
+            transform: rotate(-3deg);
+        }
+
+        .squiggle {
+            position: absolute;
+            z-index: 5;
+        }
+
+        .heart-glow {
+            text-shadow: 0 0 18px rgba(88, 166, 255, 0.25);
+        }
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<div class="blob-1"></div>
+<div class="blob-2"></div>
+<svg class="doodle-star" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" style="top: 96px; left: 96px; width: 40px;" viewBox="0 0 24 24">
+<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+</svg>
+<svg class="doodle-star" fill="none" stroke="#3fb950" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" style="bottom: 120px; right: 200px; width: 30px; transform: rotate(45deg);" viewBox="0 0 24 24">
+<path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+</svg>
+<div class="main-content w-full h-full px-16 flex items-center justify-between">
+<div class="w-7/12 flex flex-col justify-center space-y-6 z-10 pl-8">
+<div class="inline-block transform -rotate-2 origin-bottom-left w-max">
+<p class="bg-aws-orange text-white px-4 py-1 font-bold tracking-wider text-sm rounded-sm uppercase mb-2">
+                        GitHub Copilot
+                    </p>
+</div>
+<div class="relative">
+<h1 class="hero-title text-8xl text-white mb-4">
+                        THANK<br/>
+<span class="text-aws-orange">YOU</span>
+</h1>
+<svg class="absolute -right-4 top-10 text-aws-dark" fill="none" viewBox="0 0 109 111" xmlns="http://www.w3.org/2000/svg" style="width:100px;height:auto;transform:rotate(-15deg)">
+<path d="M86.5 15.5C76.8333 30.5 54.4 63.3 22.5 73M22.5 73L35.5 59.5M22.5 73L43 78.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></path>
+</svg>
+</div>
+<div class="mt-4 max-w-lg">
+<p class="text-xl text-aws-dark font-medium leading-relaxed">
+                        We appreciate your time, support, and the awesome GitHub community that keeps building forward.
+                    </p>
+</div>
+<div class="flex flex-wrap gap-3 mt-4">
+<div class="role-pill">
+<i class="fab fa-github text-aws-orange text-xl"></i>
+<span class="text-white">We ❤️ GitHub</span>
+</div>
+<div class="role-pill">
+<i class="fas fa-robot text-green-400 text-xl"></i>
+<span class="text-white">Powered by Copilot</span>
+</div>
+<div class="role-pill">
+<i class="fas fa-code-branch text-aws-orange text-xl"></i>
+<span class="text-white">Open Source Forever</span>
+</div>
+</div>
+</div>
+<div class="w-5/12 flex justify-center items-center relative pr-8">
+<div class="photo-frame w-80 h-96 flex items-center justify-center relative group">
+<div class="text-center p-8">
+<div class="mx-auto mb-6 w-28 h-28 rounded-full flex items-center justify-center bg-aws-dark border border-aws-dark">
+<i class="fab fa-github text-aws-orange text-5xl"></i>
+</div>
+<p class="font-bold text-white text-3xl mb-2 heart-glow">We ❤️ GitHub</p>
+<p class="text-sm text-gray-500 mt-2">Thank you for being part of the journey.</p>
+</div>
+<div class="absolute -top-6 -right-6 bg-aws-orange text-white w-24 h-24 rounded-full flex items-center justify-center font-bold text-center text-sm sticker-badge z-20 border-4 border-white">
+<p class="m-0 leading-tight">Thank<br/>You</p>
+</div>
+</div>
+<svg class="squiggle absolute -bottom-8 -left-8 w-24 text-aws-dark" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="4" viewBox="0 0 100 20">
+<path d="M5 10 Q 25 20, 45 10 T 85 10"></path>
+</svg>
+<div class="absolute top-10 right-0 text-6xl text-green-400 opacity-20 transform rotate-12">
+<i class="fas fa-heart"></i>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>
